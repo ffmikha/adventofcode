@@ -47,12 +47,19 @@ Each puzzle contains:
 
 ## 📅 Progress 2025
 
-| Day | adventofcode.com | mscroggs.co.uk |
-|-----|------------------|----------------|
-| 1   | ✅               | ✅             |
-| 2   | ✅               | ✅             |
-| 3   | ✅               | ✅             |
-| 4   | ✅               | ✅             |
-| 5   | ✅               | ✅             |
-| 6   | ✅               | ✅             |
-| 7   | ✅               | ✅             |
+| Day | adventofcode.com | mscroggs.co.uk | AI Assisted |
+|-----|------------------|----------------|-------------|
+| 1   | ✅               | ✅             |             |
+| 2   | ✅               | ✅             |             |
+| 3   | ✅               | ✅             |             |
+| 4   | ✅               | ✅             |             |
+| 5   | ✅               | ✅             |             |
+| 6   | ✅               | ✅             |             |
+| 7   | ✅               | ✅             |             |
+| 8   | ✅               |                | ✅          |
+
+## 🤖 AI Assistance Details
+
+| Day | Puzzle | Description |
+|-----|--------|-------------|
+| 8   | adventofcode.com | Explaining part 2's problem and suggesting an algorithm |

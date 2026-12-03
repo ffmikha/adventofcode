@@ -66,6 +66,7 @@ Each mscroggs.co.uk puzzle contains a `puzzle.md` with the question and the work
 | Day | adventofcode.com | mscroggs.co.uk | AI Assisted |
 |-----|------------------|----------------|-------------|
 | 1   | ✅               | ✅             | ✅          |
+| 2   | ✅               | ✅             | ✅          |
 
 ## 🤖 AI Assistance Details
 
@@ -75,3 +76,5 @@ Each mscroggs.co.uk puzzle contains a `puzzle.md` with the question and the work
 | 2025 | 9   | adventofcode.com | Part 1: checking the approach and the area formula. Part 2: counterexamples to the proposed checks (slot, outside notch, loop direction), then implementing the agreed check and cross-checking it with a brute-force solver |
 | 2026 | 1   | adventofcode.com | Implementing the user's approach in code |
 | 2026 | 1   | mscroggs.co.uk | Checking the approach and the answer (flagged a missing number) |
+| 2026 | 2   | adventofcode.com | Part 1: implementing the user's approach. Part 2: implementing the user's reordering and confirming it is optimal (proof sketch and brute-force check) |
+| 2026 | 2   | mscroggs.co.uk | Checking the approach and the answer |
